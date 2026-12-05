@@ -9,4 +9,3 @@ Leite
 
 #### Ingredientes 04
 Chocolate
-teste
